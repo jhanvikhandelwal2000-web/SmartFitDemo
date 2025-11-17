@@ -1,0 +1,19 @@
+<html>
+  <body>
+    <h2>Update Record</h2>
+
+    <form method="POST">
+      Date: <input name="date" value="{{ record.date }}" /><br />
+      Exercise: <input name="exercise" value="{{ record.exercise }}" /><br />
+      Duration: <input name="duration" value="{{ record.duration }}" /><br />
+      Weight: <input name="weight" value="{{ record.weight }}" /><br />
+      Steps: <input name="steps" value="{{ record.steps }}" /><br />
+      Calories: <input name="calories" value="{{ record.calories }}" /><br />
+      Heart Rate:
+      <input name="heart_rate" value="{{ record.heart_rate }}" /><br />
+      Reps: <input name="reps" value="{{ record.reps }}" /><br /><br />
+
+      <button type="submit">Update</button>
+    </form>
+  </body>
+</html>

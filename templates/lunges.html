@@ -1,0 +1,16 @@
+<html>
+  <body>
+    <h2>Lunges</h2>
+
+    <img src="/video_feed_lunges" width="600" />
+
+    <br /><br />
+    <button onclick="reset()">Reset</button>
+
+    <script>
+      function reset() {
+        fetch("/reset_lunges", { method: "POST" });
+      }
+    </script>
+  </body>
+</html>

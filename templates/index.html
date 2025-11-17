@@ -1,0 +1,29 @@
+<html>
+  <body>
+    <h2>Your Activity Records</h2>
+
+    <a href="/stats">View Stats</a><br /><br />
+
+    <form method="POST" action="/add">
+      Date: <input name="date" required /><br />
+      Exercise: <input name="exercise" required /><br />
+      Duration (min): <input name="duration" required /><br />
+      Weight (kg): <input name="weight" required /><br />
+      Steps: <input name="steps" /><br />
+      Calories: <input name="calories" /><br />
+      Heart Rate: <input name="heart_rate" /><br />
+      Reps: <input name="reps" /><br /><br />
+      <button type="submit">Add Record</button>
+    </form>
+
+    <br /><br />
+
+    {% for r in records %}
+    <p>
+      {{ r.date }} — {{ r.exercise }} —
+      <a href="/update/{{ r._id }}">Edit</a> |
+      <a href="/delete/{{ r._id }}">Delete</a>
+    </p>
+    {% endfor %}
+  </body>
+</html>

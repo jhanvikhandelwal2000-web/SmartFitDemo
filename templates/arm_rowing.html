@@ -1,0 +1,16 @@
+<html>
+  <body>
+    <h2>Arm Rowing</h2>
+
+    <img src="/video_feed_arm_rowing" width="600" />
+
+    <br /><br />
+    <button onclick="reset()">Reset</button>
+
+    <script>
+      function reset() {
+        fetch("/reset_arm_rowing", { method: "POST" });
+      }
+    </script>
+  </body>
+</html>

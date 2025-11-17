@@ -1,0 +1,16 @@
+<html>
+  <body>
+    <h2>Tricep Pushback</h2>
+
+    <img src="/video_feed_tricep" width="600" />
+
+    <br /><br />
+    <button onclick="reset()">Reset</button>
+
+    <script>
+      function reset() {
+        fetch("/reset_tricep", { method: "POST" });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<html>
+  <body>
+    <h2>Diet Recommendation</h2>
+
+    <form method="POST" action="/recommend">
+      Age: <input name="age" required /><br /><br />
+      Weight (kg): <input name="weight" required /><br /><br />
+      Height (cm): <input name="height" required /><br /><br />
+
+      Gender:
+      <select name="gender">
+        <option>Male</option>
+        <option>Female</option></select
+      ><br /><br />
+
+      Activity:
+      <select name="activity">
+        <option>Sedentary</option>
+        <option>Moderate</option>
+        <option>Active</option></select
+      ><br /><br />
+
+      Preference:
+      <select name="preference">
+        <option>Veg</option>
+        <option>Non-Veg</option></select
+      ><br /><br />
+
+      Goal:
+      <select name="goal">
+        <option>Weight Loss</option>
+        <option>Weight Gain</option>
+        <option>Maintain</option></select
+      ><br /><br />
+
+      <button type="submit">Get Recommendation</button>
+    </form>
+  </body>
+</html>
